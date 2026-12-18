@@ -1,0 +1,20 @@
+{
+  "name": "Hybrid_UniMatch",
+  "adapter": "benchmark.hybrid_adapter:HybridAdapter",
+  "checkpoint": "checkpoints/Hybrid_UniMatch/best_model.pth",
+  "training_data": "FOCUS + unlabeled manifest",
+  "training": {
+    "kind": "external",
+    "command": [
+      "python",
+      "-m",
+      "benchmark.hybrid_train",
+      "--epochs",
+      "50",
+      "--batch-size",
+      "1",
+      "--freeze-bn",
+      "--ssl"
+    ]
+  }
+}

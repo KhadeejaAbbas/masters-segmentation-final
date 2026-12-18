@@ -1,0 +1,20 @@
+{
+  "name": "UniMatch_UNet_V10",
+  "adapter": "inference.adapters.unet:UNetAdapter",
+  "checkpoint": "checkpoints/UniMatch_v10/best_model.pth",
+  "scale": 0.5,
+  "bilinear": false,
+  "training_data": "FOCUS plus additional unlabeled four-chamber frames",
+  "training": {
+    "kind": "external",
+    "command": [
+      "python", "-m", "benchmark.unimatch_train",
+      "--epochs", "50",
+      "--lr", "0.00001",
+      "--threshold", "0.95",
+      "--lambda-u", "0.5",
+      "--rampup-epochs", "10",
+      "--freeze-bn"
+    ]
+  }
+}

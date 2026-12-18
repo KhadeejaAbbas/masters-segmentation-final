@@ -1,0 +1,17 @@
+{
+  "name": "UNet_Finetuned_Control",
+  "adapter": "inference.adapters.unet:UNetAdapter",
+  "checkpoint": "checkpoints/UniMatch_v6/best_model.pth",
+  "scale": 0.5,
+  "bilinear": false,
+  "training_data": "FOCUS labeled training split only",
+  "training": {
+    "kind": "external",
+    "command": [
+      "python", "-m", "benchmark.unimatch_train",
+      "--epochs", "50",
+      "--lr", "0.00001",
+      "--lambda-u", "0"
+    ]
+  }
+}

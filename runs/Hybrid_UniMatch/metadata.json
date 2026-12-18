@@ -1,0 +1,40 @@
+{
+  "parameters": 40959987,
+  "trainable_parameters": 40959987,
+  "image_size": 256,
+  "precision": "float32",
+  "batch_size": 1,
+  "model": "Hybrid_UniMatch",
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.14.1",
+  "cuda": "13.2",
+  "python": "3.11.4",
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "FOCUS + unlabeled manifest",
+  "config": {
+    "name": "Hybrid_UniMatch",
+    "adapter": "benchmark.hybrid_adapter:HybridAdapter",
+    "checkpoint": "checkpoints/Hybrid_UniMatch/best_model.pth",
+    "training_data": "FOCUS + unlabeled manifest",
+    "training": {
+      "kind": "external",
+      "command": [
+        "python",
+        "-m",
+        "benchmark.hybrid_train",
+        "--epochs",
+        "50",
+        "--batch-size",
+        "1",
+        "--freeze-bn",
+        "--ssl"
+      ]
+    }
+  },
+  "timing_scope": "end-to-end includes decode, preprocessing, transfer, forward, postprocessing; excludes saving",
+  "checkpoint": "checkpoints/Hybrid_UniMatch/best_model.pth",
+  "checkpoint_sha256": "7ee25e6757efd678869d5568671ab7caed85e75c2143bc96ca058ca5a6c6931e",
+  "checkpoint_bytes": 164182988
+}

@@ -1,0 +1,11 @@
+{
+    "name": "UNet_MedSAM",
+    "adapter": "benchmark.medsam_adapter:MedSAMAdapter",
+    "checkpoint": "checkpoints/MedSAM/medsam_vit_b.pth",
+    "prompts": "configs/medsam_prompts.json",
+    "prompt_source": "automatic_image_only",
+    "training": {
+        "kind": "unavailable"
+    },
+    "blocker": "Pretrained inference only"
+}

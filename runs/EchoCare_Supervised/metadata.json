@@ -1,0 +1,38 @@
+{
+  "parameters": 174023742,
+  "trainable_parameters": 53802054,
+  "image_size": 256,
+  "precision": "float32",
+  "batch_size": 1,
+  "model": "EchoCare_Supervised",
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.5.1",
+  "cuda": "12.2",
+  "python": "3.11.4",
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "FOCUS fixed training split",
+  "config": {
+    "name": "EchoCare_Supervised",
+    "adapter": "benchmark.echocare_adapter:EchoCareAdapter",
+    "checkpoint": "checkpoints/EchoCare_Supervised2/best_model.pth",
+    "training_data": "FOCUS fixed training split",
+    "training": {
+      "kind": "external",
+      "command": [
+        "python",
+        "-m",
+        "benchmark.echocare_train",
+        "--epochs",
+        "50",
+        "--batch-size",
+        "1"
+      ]
+    }
+  },
+  "timing_scope": "end-to-end includes decode, preprocessing, transfer, forward, postprocessing; excludes saving",
+  "checkpoint": "checkpoints/EchoCare_Supervised2/best_model.pth",
+  "checkpoint_sha256": "e160361fd163c89fa3757318a8bb4e8bb3780d7f86e430c3331445a2ed8fa28f",
+  "checkpoint_bytes": 697105773
+}

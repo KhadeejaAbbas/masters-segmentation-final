@@ -1,0 +1,7 @@
+{
+  "name": "Hybrid ResNet-UNETR",
+  "training": {
+    "kind": "unavailable"
+  },
+  "blocker": "Exact architecture and citation required"
+}

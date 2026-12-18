@@ -1,0 +1,25 @@
+{
+  "total_parameters": 46327157,
+  "forward_scope": "native predict_single_npy_array includes internal preprocessing/postprocessing",
+  "model": "nnUNet",
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.14.1",
+  "cuda": "13.2",
+  "python": "3.11.4",
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "FOCUS fixed training split",
+  "config": {
+    "name": "nnUNet",
+    "adapter": "benchmark.nnunet_adapter:NNUNetAdapter",
+    "workspace": "nnunet_workspace",
+    "dataset": "Dataset601_FOCUS",
+    "dataset_id": 601,
+    "training": {
+      "kind": "nnunet"
+    },
+    "training_data": "FOCUS fixed training split"
+  },
+  "timing_scope": "end-to-end includes decode, preprocessing, transfer, forward, postprocessing; excludes saving"
+}

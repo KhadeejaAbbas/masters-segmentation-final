@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02T14:40:09.206145+00:00",
+  "python": "3.11.4",
+  "numpy": "2.2.2",
+  "distance_units": "pixels",
+  "hd95": "max of directional 95th percentiles",
+  "assd": "pooled boundary pixel distances, not physical surface-length weighted",
+  "empty_policy": "both empty Dice/IoU=1; undefined ratios and boundary distances NaN; failures separately counted",
+  "bootstrap": "2000 resamples of unit means, seed 42",
+  "unit": "filename",
+  "temporal": "annotated adjacent frames only; no motion compensation",
+  "visual_cases": null,
+  "models": [
+    "UNet",
+    "nnUNet",
+    "UNet_MedSAM",
+    "DCD",
+    "UniMatch",
+    "UNet_FrozenBN"
+  ]
+}

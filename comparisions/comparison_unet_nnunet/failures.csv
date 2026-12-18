@@ -1,0 +1,5 @@
+model,class,missed,spurious,both_empty
+UNet,cardiac,4,0,0
+UNet,thorax,4,0,0
+nnUNet,cardiac,0,0,0
+nnUNet,thorax,0,0,0

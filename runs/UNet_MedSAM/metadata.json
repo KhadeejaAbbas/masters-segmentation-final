@@ -1,0 +1,31 @@
+{
+  "total_parameters": 93735472,
+  "prompt_source": "automatic_image_only",
+  "overlap_policy": "cardiac priority",
+  "missing_prompt_policy": "empty segmentation",
+  "prompt_acquisition_in_timing": false,
+  "model": "UNet_MedSAM",
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.14.1",
+  "cuda": "13.2",
+  "python": "3.11.4",
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "unknown",
+  "config": {
+    "name": "UNet_MedSAM",
+    "adapter": "benchmark.medsam_adapter:MedSAMAdapter",
+    "checkpoint": "checkpoints/MedSAM/medsam_vit_b.pth",
+    "prompts": "configs/medsam_prompts.json",
+    "prompt_source": "automatic_image_only",
+    "training": {
+      "kind": "unavailable"
+    },
+    "blocker": "Pretrained inference only"
+  },
+  "timing_scope": "end-to-end includes decode, preprocessing, transfer, forward, postprocessing; excludes saving",
+  "checkpoint": "checkpoints/MedSAM/medsam_vit_b.pth",
+  "checkpoint_sha256": "34b34b78c1d18cb8c6bf84cf9c00e135d6d6c965699f3c0e31ef1bc9dcb5be74",
+  "checkpoint_bytes": 375049145
+}

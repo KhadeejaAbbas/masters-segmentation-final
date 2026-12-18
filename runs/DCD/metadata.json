@@ -1,0 +1,40 @@
+{
+  "total_parameters": 26239725,
+  "image_size": 512,
+  "backbone": "legacy_xception",
+  "implementation": "DCD paper-based adaptation",
+  "model": "DCD_Reproduction",
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.14.1",
+  "cuda": "13.2",
+  "python": "3.11.4",
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "FOCUS fixed training split",
+  "config": {
+    "name": "DCD_Reproduction",
+    "adapter": "benchmark.dcd_adapter:DCDAdapter",
+    "checkpoint": "checkpoints/DCD/best_model.pth",
+    "image_size": 512,
+    "training_data": "FOCUS fixed training split",
+    "training": {
+      "kind": "external",
+      "command": [
+        "python",
+        "-m",
+        "benchmark.dcd_train",
+        "--epochs",
+        "400",
+        "--batch-size",
+        "8",
+        "--patience",
+        "30"
+      ]
+    }
+  },
+  "timing_scope": "end-to-end includes decode, preprocessing, transfer, forward, postprocessing; excludes saving",
+  "checkpoint": "checkpoints/DCD/best_model.pth",
+  "checkpoint_sha256": "7a1e6972c0783adf7bff5d333bc826a9a84a414fc192b7c446b35cc5e56cc163",
+  "checkpoint_bytes": 105320752
+}

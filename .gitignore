@@ -1,0 +1,27 @@
+# Model weights
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Datasets
+data_focus/
+
+# nnU-Net generated workspace
+nnunet_workspace/
+
+# External pretrained weights
+**/pretrained_weights/
+
+# Virtual environments
+.venv*/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SLURM logs
+*.out
+*.err

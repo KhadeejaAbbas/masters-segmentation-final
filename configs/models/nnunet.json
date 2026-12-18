@@ -1,0 +1,11 @@
+{
+  "name": "nnUNet",
+  "adapter": "benchmark.nnunet_adapter:NNUNetAdapter",
+  "workspace": "nnunet_workspace",
+  "dataset": "Dataset601_FOCUS",
+  "dataset_id": 601,
+  "training": {
+    "kind": "nnunet"
+  },
+  "training_data": "FOCUS fixed training split"
+}

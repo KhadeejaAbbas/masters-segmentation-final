@@ -1,0 +1,48 @@
+{
+  "total_parameters": 31037763,
+  "trainable_parameters": 31037763,
+  "scale": 0.5,
+  "bilinear": false,
+  "precision": "float32",
+  "batch_size": 1,
+  "model": "UniMatch_UNet",
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.14.1",
+  "cuda": "13.2",
+  "python": "3.11.4",
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "FOCUS plus additional unlabeled four-chamber frames",
+  "config": {
+    "name": "UniMatch_UNet",
+    "adapter": "inference.adapters.unet:UNetAdapter",
+    "checkpoint": "checkpoints/UniMatch_v11/best_model.pth",
+    "scale": 0.5,
+    "bilinear": false,
+    "training_data": "FOCUS plus additional unlabeled four-chamber frames",
+    "training": {
+      "kind": "external",
+      "command": [
+        "python",
+        "-m",
+        "benchmark.unimatch_train",
+        "--epochs",
+        "50",
+        "--lr",
+        "0.00001",
+        "--threshold",
+        "0.95",
+        "--lambda-u",
+        "1.0",
+        "--rampup-epochs",
+        "10",
+        "--freeze-bn"
+      ]
+    }
+  },
+  "timing_scope": "end-to-end includes decode, preprocessing, transfer, forward, postprocessing; excludes saving",
+  "checkpoint": "checkpoints/UniMatch_v11/best_model.pth",
+  "checkpoint_sha256": "ef12258849dc07717d37222a3967aca65c09e5d49fd8f0d047583171cf88a9dc",
+  "checkpoint_bytes": 124241415
+}

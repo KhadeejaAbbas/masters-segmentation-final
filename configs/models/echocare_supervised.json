@@ -1,0 +1,18 @@
+{
+  "name": "EchoCare_Supervised",
+  "adapter": "benchmark.echocare_adapter:EchoCareAdapter",
+  "checkpoint": "checkpoints/EchoCare_Supervised2/best_model.pth",
+  "training_data": "FOCUS fixed training split",
+  "training": {
+    "kind": "external",
+    "command": [
+      "python",
+      "-m",
+      "benchmark.echocare_train",
+      "--epochs",
+      "50",
+      "--batch-size",
+      "1"
+    ]
+  }
+}

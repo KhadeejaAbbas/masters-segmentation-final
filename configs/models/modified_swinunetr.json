@@ -1,0 +1,7 @@
+{
+  "name": "Modified 3D SwinUNETR",
+  "training": {
+    "kind": "unavailable"
+  },
+  "blocker": "Exact paper and volume/frame assembly required"
+}

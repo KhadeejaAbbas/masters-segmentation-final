@@ -1,0 +1,21 @@
+{
+  "model": "UNet",
+  "checkpoint": "checkpoints/best_model.pth",
+  "checkpoint_sha256": "4d8321b502b224c8617c2e3ee79583dcf443fe1d0506309382a258eabeb41033",
+  "checkpoint_bytes": 124241479,
+  "total_parameters": 31037763,
+  "trainable_parameters": 31037763,
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.14.1",
+  "cuda": "13.2",
+  "python": "3.11.4",
+  "scale": 0.5,
+  "bilinear": false,
+  "precision": "float32",
+  "batch_size": 1,
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "FOCUS training split",
+  "timing_scope": "end-to-end includes file decode, preprocessing, transfer, forward, postprocessing; excludes saving"
+}

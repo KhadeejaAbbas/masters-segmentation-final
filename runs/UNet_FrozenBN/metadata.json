@@ -1,0 +1,44 @@
+{
+  "total_parameters": 31037763,
+  "trainable_parameters": 31037763,
+  "scale": 0.5,
+  "bilinear": false,
+  "precision": "float32",
+  "batch_size": 1,
+  "model": "UNet_Finetuned_FrozenBN",
+  "device": "cuda",
+  "gpu": "NVIDIA L40S",
+  "torch": "2.14.1",
+  "cuda": "13.2",
+  "python": "3.11.4",
+  "warmup": 5,
+  "repeats": 10,
+  "training_data": "FOCUS labeled training split only",
+  "config": {
+    "name": "UNet_Finetuned_FrozenBN",
+    "adapter": "inference.adapters.unet:UNetAdapter",
+    "checkpoint": "checkpoints/UniMatch_v9/best_model.pth",
+    "scale": 0.5,
+    "bilinear": false,
+    "training_data": "FOCUS labeled training split only",
+    "training": {
+      "kind": "external",
+      "command": [
+        "python",
+        "-m",
+        "benchmark.unimatch_train",
+        "--epochs",
+        "50",
+        "--lr",
+        "0.00001",
+        "--lambda-u",
+        "0",
+        "--freeze-bn"
+      ]
+    }
+  },
+  "timing_scope": "end-to-end includes decode, preprocessing, transfer, forward, postprocessing; excludes saving",
+  "checkpoint": "checkpoints/UniMatch_v9/best_model.pth",
+  "checkpoint_sha256": "fb8f934d52d161f1cbfc2ec7cbb3338bde4e2bfaa28c29d112849c70bd97160a",
+  "checkpoint_bytes": 124241415
+}

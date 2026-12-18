@@ -1,0 +1,19 @@
+{
+  "name": "EchoCare_UniMatch",
+  "adapter": "benchmark.echocare_adapter:EchoCareAdapter",
+  "checkpoint": "checkpoints/EchoCare_UniMatch2/best_model.pth",
+  "training_data": "FOCUS + unlabeled manifest",
+  "training": {
+    "kind": "external",
+    "command": [
+      "python",
+      "-m",
+      "benchmark.echocare_train",
+      "--epochs",
+      "50",
+      "--batch-size",
+      "1",
+      "--ssl"
+    ]
+  }
+}

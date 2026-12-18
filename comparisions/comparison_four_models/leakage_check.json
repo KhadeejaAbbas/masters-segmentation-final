@@ -1,0 +1,14 @@
+{
+  "checked": [
+    {
+      "split": "training",
+      "count": 200
+    },
+    {
+      "split": "validation",
+      "count": 50
+    }
+  ],
+  "exact_duplicates": [],
+  "limitation": "No patient-level training IDs or pretrained dataset provenance verified"
+}

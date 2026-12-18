@@ -1,0 +1,7 @@
+{
+  "name": "Hurtado ensemble",
+  "training": {
+    "kind": "unavailable"
+  },
+  "blocker": "Exact member architectures, fusion and weights required"
+}
